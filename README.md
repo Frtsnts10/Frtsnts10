@@ -111,9 +111,6 @@ IT graduate who loves turning ideas into clean, fast web apps. I mostly work in 
 <p align="center">
   <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Frtsnts10&theme=github_dark" alt="Top languages"/>
   <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Frtsnts10&theme=github_dark" alt="Most commit language"/>
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Frtsnts10&theme=github-dark-blue&hide_border=true"/>
     <img height="165" src="https://streak-stats.demolab.com/?user=Frtsnts10&hide_border=true" alt="GitHub streak"/>
